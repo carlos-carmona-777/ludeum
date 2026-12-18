@@ -1,6 +1,6 @@
 {
   "ajuste": "2026-12-18-facil",
-  "versionMinima": "1.1",
+  "versionMinima": "1.2",
   "versionMaxima": "1.6.7",
   "juegos": {
     "oware": { "facil": -1 },
